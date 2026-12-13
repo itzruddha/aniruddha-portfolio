@@ -64,9 +64,9 @@ export const projectDetails: Record<string, { headline: string; overview: string
 };
 export const featuredSkills = ["Next.js", "Python", "PostgreSQL", "AI-enabled web applications"];
 export const experience = [
-  { company: "Esyacode Software", role: "Junior PHP Developer", dates: "Oct 2020 — Oct 2021", description: "I worked on online stores, customer management tools and point-of-sale systems with Laravel and Vue.js.", mode: "Remote", current: false },
-  { company: "Ebox Technologies", role: "Web Developer", dates: "Oct 2021 — Feb 2022", description: "My web development work here included MySQL and REST APIs.", mode: "Kolkata · Remote", current: false },
-  { company: "Fusion TechLab", role: "Web Developer", dates: "Feb 2022 — Dec 2023", description: "I worked on Laravel and Node.js projects. My toolkit here included MySQL and REST APIs.", mode: "Kolkata · On-site", current: false },
-  { company: "Cybergys Technologies", role: "Web Developer", dates: "Mar 2024 — Present", description: "I joined the Kolkata team as a full-time web developer in March 2024.", mode: "Kolkata · On-site", current: true },
+  { company: "Esyacode Software", role: "Junior PHP Developer", dates: "Oct 2020 — Oct 2021", description: "My first PHP role took me from the storefront to the sales counter. I worked with Laravel and Vue.js on online stores, point-of-sale software and the tools businesses use to manage customer relationships.", mode: "Remote", current: false },
+  { company: "Ebox Technologies", role: "Web Developer", dates: "Oct 2021 — Feb 2022", description: "Working remotely from Kolkata, I focused on the data side of web development. MySQL and REST APIs were part of my day-to-day work with the Ebox team.", mode: "Kolkata · Remote", current: false },
+  { company: "Fusion TechLab", role: "Web Developer", dates: "Feb 2022 — Dec 2023", description: "At Fusion I moved between two backend ecosystems, PHP with Laravel and JavaScript with Node.js. Across those projects I worked with MySQL for application data and REST APIs for exchanging it.", mode: "Kolkata · On-site", current: false },
+  { company: "Cybergys Technologies", role: "Web Developer", dates: "Mar 2024 — Present", description: "I joined Cybergys in March 2024 and work on-site with the web development team in Kolkata. I came to this role with a background in retail software, databases and web APIs.", mode: "Kolkata · On-site", current: true },
 ];
 
