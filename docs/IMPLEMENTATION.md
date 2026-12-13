@@ -52,3 +52,7 @@ Read root design-qa.md for the honest current visual-testing state. The first bu
 ## Before public deployment
 
 Finish browser QA, compare desktop/mobile screenshots to the references, review the portrait, and supply missing real project screenshots/contact/resume content if desired. Deployment has not been requested or performed.
+
+## Current features and resume
+
+The newer multipage implementation uses the user-supplied GitHub and email. The earlier missing-contact/resume notes above are historical. Resume is generated and available on /resume; additional projects are included in the one-page PDF and HTML resume. Read MULTIPAGE-UPDATE.md and BUILD-STATUS.md for authoritative current routes, interactions and test results.

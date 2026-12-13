@@ -27,3 +27,11 @@ Full expanded LinkedIn Skills list, GitHub URL, public email and résumé were n
 ## Portrait
 
 New monochrome portrait has the user's glasses and striped shirt; phone removed and arms lowered for the website. AI editing can introduce facial or edge differences, so the original is retained for comparison.
+
+## Multipage update verification
+
+The latest update adds GitHub/email, downloadable PDF, five main pages and six project-detail pages, all prerendered. Lint, TypeScript and production build passed after the multipage changes. A final node scripts/check-site.mjs run checks the six project routes, all other pages, eight image files, PDF response bytes and 404 behaviour.
+
+Browser smoke checks resumed in native Chrome on this later authorized turn: Work navigation, AI category filter, empty search state, reset to all results, and resume preview toggle/embedded PDF were observed. Desktop Work/Resume and mobile Contact layouts were inspected. Full visual comparison and exhaustive mobile/clipboard/form checks remain incomplete, as documented in MULTIPAGE-UPDATE.md. No backend email delivery is claimed.
+
+Final result: node scripts/check-site.mjs PASSED for all 11 content routes, all eight PNG assets, the downloadable PDF bytes/content type, contact/GitHub links, prohibited-term absence and the custom 404 response. PDF recheck passed: one page, all four newly supplied project names, 9 link annotations. Final lint, TypeScript and production build passed. Browser interaction/fidelity limitations remain as recorded separately.

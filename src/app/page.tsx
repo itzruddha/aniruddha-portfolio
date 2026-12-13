@@ -33,7 +33,7 @@ export default function Home() {
       </div>
 
       <section id="work" className="work-section page-shell section-space" aria-labelledby="work-title">
-        <div className="section-heading" data-reveal><div><p className="eyebrow"><span>01 /</span> A few things I’m building</p><h2 id="work-title">Selected work<span className="lime-text">.</span></h2></div><span className="section-count">(02)</span></div>
+        <div className="section-heading" data-reveal><div><p className="eyebrow"><span>01 /</span> Products & website projects</p><h2 id="work-title">Selected work<span className="lime-text">.</span></h2></div><span className="section-count">({String(projects.length).padStart(2,"0")})</span></div>
         <div className="project-grid">
           {projects.map(project => <ProjectCard key={project.id} project={project} />)}
         </div>

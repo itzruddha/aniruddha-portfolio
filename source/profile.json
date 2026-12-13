@@ -146,17 +146,49 @@
       "status": "Proposed concept only; not built",
       "description": "Proposed document Q&A and summarization demonstration.",
       "mustLabelAsConcept": true
+    },
+    {
+      "name": "Hindustan Planet",
+      "url": "https://www.hindustanplanet.com/",
+      "description": "Global trade and business services.",
+      "status": "User-supplied portfolio project",
+      "personalContribution": null,
+      "stack": null,
+      "metrics": null
+    },
+    {
+      "name": "QuackQuack",
+      "url": "https://quackquack.com/",
+      "description": "Home-improvement discovery and comparison.",
+      "status": "User-supplied portfolio project",
+      "personalContribution": null,
+      "stack": null,
+      "metrics": null
+    },
+    {
+      "name": "Bestpicksfor",
+      "url": "https://bestpicksfor.com/",
+      "description": "Website project; business details not yet verified.",
+      "status": "User-supplied portfolio project",
+      "personalContribution": null,
+      "stack": null,
+      "metrics": null
+    },
+    {
+      "name": "Nicobar",
+      "url": "https://www.nicobar.com/",
+      "description": "Lifestyle e-commerce.",
+      "status": "User-supplied portfolio project",
+      "personalContribution": null,
+      "stack": null,
+      "metrics": null
     }
   ],
   "unknowns": [
     "Expanded LinkedIn Skills list",
     "Full About section",
     "Third certification",
-    "Detailed contributions and stack for each project",
-    "GitHub URL",
-    "Email address for publication",
-    "Resume file",
-    "High-resolution portrait"
+    "Detailed contributions and stack for each project"
   ],
   "photoNote": "Design mockup portrait is AI-generated from the supplied screenshot reference; use a user-approved original portrait for the finished site.",
   "provenance": {
@@ -164,6 +196,9 @@
     "timezone": "Asia/Calcutta",
     "profileSource": "source/linkedin-profile-screenshot.png",
     "directLinkedInRead": "Blocked by sign-in wall; all profile facts are transcribed from user screenshot or chat."
-  }
+  },
+  "github": "https://github.com/itzruddha",
+  "email": "aniruddhamandal540@gmail.com",
+  "publicCopyPreference": "Use opportunities, projects and collaborations. Do not use the word freelance in website copy.",
+  "resumeFile": "public/resume/Aniruddha-Mandal-Resume.pdf"
 }
-

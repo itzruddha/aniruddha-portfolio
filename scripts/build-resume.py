@@ -70,6 +70,15 @@ story.append(Spacer(1, 4))
 story.append(p('<b>GlamSheet</b> | Platform for salons, spas and beauty businesses', body))
 story.append(p('A dedicated business workspace for beauty businesses. <link href="https://dev.glamsheet.com/">dev.glamsheet.com</link>', small))
 
+heading('Additional website projects')
+for name, url in [
+    ('Hindustan Planet', 'https://www.hindustanplanet.com/'),
+    ('QuackQuack', 'https://quackquack.com/'),
+    ('Bestpicksfor', 'https://bestpicksfor.com/'),
+    ('Nicobar', 'https://www.nicobar.com/'),
+]:
+    story.append(p(f'<b>{name}</b> | <link href="{url}">{url}</link>', small))
+
 heading('Education')
 story.append(p('<b>Brainware University</b> | BCA, Computer Science', body))
 story.append(p('Jun 2017 - Jul 2020 | Grade: A+', small))

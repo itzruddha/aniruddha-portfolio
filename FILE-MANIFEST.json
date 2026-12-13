@@ -6,8 +6,8 @@
   },
   {
     "path": "CONTINUE-PROMPT.txt",
-    "bytes": 1837,
-    "sha256": "C8AC1B01ED0EC52E93AC5A3DFB8140F295F04AE1AEA9464C1BFBF7900D9330A9"
+    "bytes": 2722,
+    "sha256": "6D4CA9E8BC4F96EED5F0B22E442A8D4DC0EBF5A6D998BD9BF5371A1772E5ADA0"
   },
   {
     "path": "DESIGN-GALLERY.html",
@@ -16,8 +16,8 @@
   },
   {
     "path": "design-qa.md",
-    "bytes": 3991,
-    "sha256": "4D09440D437514A2A8AC3E269DA818841AF2D875113187237BACB6EF755F6E2D"
+    "bytes": 4457,
+    "sha256": "EAF914F784539F483A2060CA029AE3D1667EE785ECD518E29707E20458E5B1D4"
   },
   {
     "path": "eslint.config.mjs",
@@ -51,8 +51,8 @@
   },
   {
     "path": "README.md",
-    "bytes": 2064,
-    "sha256": "2919561FFF636724556D7F9458EEDA4E184445D49161F1C746DE65C0B57F3EB6"
+    "bytes": 2872,
+    "sha256": "30F4D38B5984B574DE40064DC75981273424841E61E290F05D15DED1153F8867"
   },
   {
     "path": "tsconfig.json",
@@ -116,8 +116,8 @@
   },
   {
     "path": "docs/BUILD-STATUS.md",
-    "bytes": 2180,
-    "sha256": "3649DD4F0E096A6300F1FF60B7852D1E502C0EB12B4473020546DD42CDD320D7"
+    "bytes": 3418,
+    "sha256": "326298D5D4C7B0639CA1A765B38A4C232BCED3B07F41EF126947649D91155DB3"
   },
   {
     "path": "docs/CONVERSATION-SUMMARY.md",
@@ -141,8 +141,13 @@
   },
   {
     "path": "docs/IMPLEMENTATION.md",
-    "bytes": 3731,
-    "sha256": "009B0235CBF09AE43F7023D86A6EB38646B4D2ECBFB47DE2D3891B6402CA9E87"
+    "bytes": 4130,
+    "sha256": "21381439B50766823347181F0E57D322CA70436BC15653FC5DE6416735747143"
+  },
+  {
+    "path": "docs/MULTIPAGE-UPDATE.md",
+    "bytes": 3781,
+    "sha256": "F53196B5C863559B5A82A8C05350940A63BEA9DCB69958225BF45F28688E42CF"
   },
   {
     "path": "docs/REFERENCES.md",
@@ -156,13 +161,18 @@
   },
   {
     "path": "source/profile.json",
-    "bytes": 5347,
-    "sha256": "4066C40C7C55F95A023D082E7C414A679B8E73BBA0ECF265A997DEACD7A28689"
+    "bytes": 6622,
+    "sha256": "4E3504C8D03EAB41342AFE8BDB84A842DA7AB3341653C7967F1627FBB7E31DAD"
   },
   {
     "path": "public/images/ASSET-NOTES.md",
-    "bytes": 1121,
-    "sha256": "AD58ADF3A4A8AB73891400791FD121AECC069E5EF722ECD51C87E03D04D0E6B5"
+    "bytes": 1753,
+    "sha256": "1228E858E82FD464D5DB4A326FC8E441C11CF9445CE1343082C18DA70FD38D32"
+  },
+  {
+    "path": "public/images/bestpicksfor-cover.png",
+    "bytes": 1670245,
+    "sha256": "B6FCF6441F2FF39BF8E79BED4D165A45179739A00DA987665EDEB276B3944DB9"
   },
   {
     "path": "public/images/expertise-orbit.png",
@@ -175,14 +185,34 @@
     "sha256": "F872718BA73A0B353A60E9656C0E01F9336608D7A649054696566CE23AC9F945"
   },
   {
+    "path": "public/images/hindustanplanet-cover.png",
+    "bytes": 1786765,
+    "sha256": "E3F2EB8B7CD567CB82C6FAC9DB1A872E61235CDC35550C3D55471C5D61C6B566"
+  },
+  {
+    "path": "public/images/nicobar-cover.png",
+    "bytes": 1949561,
+    "sha256": "BA4AFF2CB74AB8D784FBE9B812527AE54009F7158622F5FFFEE8B73BE64026F7"
+  },
+  {
     "path": "public/images/portrait-hero.png",
     "bytes": 2549836,
     "sha256": "80888E8F754D38F5092264E939D25E41FA3A905AD2CAEC9B392659B7D73D9471"
   },
   {
+    "path": "public/images/quackquack-cover.png",
+    "bytes": 1874481,
+    "sha256": "97F6771436C4C1798C3F49A15B42ABA4FEA85F89B29C014EC30E297654E32349"
+  },
+  {
     "path": "public/images/relaydesk-cover.png",
     "bytes": 1497677,
     "sha256": "302C3691CB7B45F00D9F43D8D7B2196C734C1CCF56C9D12895EFAF3AC4840594"
+  },
+  {
+    "path": "public/resume/Aniruddha-Mandal-Resume.pdf",
+    "bytes": 5170,
+    "sha256": "62311D0E405AF247C8E563F4B16684C0759BF0ABA93A10650C6A827948441CBB"
   },
   {
     "path": "src/app/globals.css",
@@ -191,18 +221,58 @@
   },
   {
     "path": "src/app/layout.tsx",
-    "bytes": 815,
-    "sha256": "CFAB081A0B8588C5F7FCDE535F20E9578CCAD5C0349D22049E117DEBB8B269CE"
+    "bytes": 1112,
+    "sha256": "A1FDA48624E2795B56709023D24C91E18F8B887502C21B237761E72B051082B1"
+  },
+  {
+    "path": "src/app/multipage.css",
+    "bytes": 23156,
+    "sha256": "9A3E34B70449863EF23B6328B203AD10BEB82CFB79CD7041D1435C5FF8BDA98B"
+  },
+  {
+    "path": "src/app/not-found.tsx",
+    "bytes": 426,
+    "sha256": "FFBFD7C88A61EC11D0BFF7DF3FC14A422C49898B62702FA1372318C05E83C013"
   },
   {
     "path": "src/app/page.tsx",
-    "bytes": 7691,
-    "sha256": "788DAE2B988D71CB738FDEEB50F1CA04304801284D322FA4697858501C1A7FD0"
+    "bytes": 6575,
+    "sha256": "F32E4D1F7A8C3FE5A4E5AA6C1613C1E4A8F24F2A593F293DB31080A1DFA714C8"
+  },
+  {
+    "path": "src/app/about/page.tsx",
+    "bytes": 3328,
+    "sha256": "3E3A3DC653CBDCF4C8C6B73976AA3EAA35713FECF46AE426565F4CE629B892BF"
+  },
+  {
+    "path": "src/app/contact/page.tsx",
+    "bytes": 1727,
+    "sha256": "083E0C59D85D0813A0CA70CBE374D3BCC3AD7849EC47D2DD134DA630AF631733"
+  },
+  {
+    "path": "src/app/resume/page.tsx",
+    "bytes": 3445,
+    "sha256": "5876DCB47EB60B98CDBA20F8CA5CF0CE2253115F0501CCEA43B20E5A6502EC7A"
+  },
+  {
+    "path": "src/app/work/page.tsx",
+    "bytes": 690,
+    "sha256": "13EC6125EDF17A825EE0A152E4132859BFD0F0D75292FC87298493E9E50244A2"
+  },
+  {
+    "path": "src/app/work/[slug]/page.tsx",
+    "bytes": 2837,
+    "sha256": "27D5530103950FDB869953C6C3CD594937E5F4790A3BCE7FA3B0817E520A3F9A"
+  },
+  {
+    "path": "src/components/interactive.tsx",
+    "bytes": 4390,
+    "sha256": "A55BE3BD3FD531F6B82B2B14810414E50CB481122A5F9E23A0E6BFA39FE0B5BB"
   },
   {
     "path": "src/components/motion.tsx",
-    "bytes": 945,
-    "sha256": "9BD2CE1EB949F00C477D88C1487F84040456FDD2FC09BFB2030D47939CBC46BE"
+    "bytes": 1288,
+    "sha256": "71CA3BE60BED75F0A045ABC08931EBCBBB61069B5E2CBD8C485ED8883B2FA060"
   },
   {
     "path": "src/components/orbit.tsx",
@@ -210,13 +280,53 @@
     "sha256": "B5404405E41645D40DFB32D8C2D57D179DEAD66586C84B3A78E5DA699691F538"
   },
   {
+    "path": "src/components/page-intro.tsx",
+    "bytes": 771,
+    "sha256": "228CDA4B51684A771ECC4396910B6B940715FC529F539F41A3C48F4A59C16731"
+  },
+  {
+    "path": "src/components/project-card.tsx",
+    "bytes": 1272,
+    "sha256": "76864A4DE5ABEBC51B074A83F0D3D03CE355703C930C3DFE8BE79A6D70C3BE54"
+  },
+  {
+    "path": "src/components/resume-actions.tsx",
+    "bytes": 1072,
+    "sha256": "8296EB1CDE7E14161B62A5BD61A45939FB7948867BD2DB04FBADAA096ED74E43"
+  },
+  {
+    "path": "src/components/site-footer.tsx",
+    "bytes": 1007,
+    "sha256": "15DF0F1874F374169802B733F557495E16061B690AB56D3984DB6CCC02F859E3"
+  },
+  {
     "path": "src/components/site-navigation.tsx",
-    "bytes": 2217,
-    "sha256": "E7AD2585552F1AAB01B6F54648C7895F806BAB0EADE0FB717E18FEFCA4436A76"
+    "bytes": 2528,
+    "sha256": "97EA2726B34F3E68C15EA386294BEB1BB420CD8887D86BA1C59796B91558D625"
+  },
+  {
+    "path": "src/components/skills-explorer.tsx",
+    "bytes": 912,
+    "sha256": "C0E31C2C5CEA135D87EBA1DCA4FEEF02B918EC77518306DE9A80D3E27091E60B"
+  },
+  {
+    "path": "src/components/work-explorer.tsx",
+    "bytes": 3300,
+    "sha256": "65381FD263003EF0D7459E4CCF491CA8D71533B7A4163A566C5239EF7D67982D"
   },
   {
     "path": "src/data/portfolio.ts",
-    "bytes": 2316,
-    "sha256": "506E10DDB677AC6A314A3AA9D1702141855FBD22E4FA808E9451D40A76BFCE0C"
+    "bytes": 7977,
+    "sha256": "A7D062CA91FD668224AB65113C8BE6FE6EBAE2BD4352B40E7F941C7175D33A1D"
+  },
+  {
+    "path": "scripts/build-resume.py",
+    "bytes": 5303,
+    "sha256": "5C1D5BDF89F1ED7A4883B301B667A34CFA6BDAFB5A3BECC3A50E9B325D577688"
+  },
+  {
+    "path": "scripts/check-site.mjs",
+    "bytes": 2147,
+    "sha256": "D20E764BC280CC4A9D3D2DFDEB3EC9DB08475263A3C593392DF25BDC8FF5ECE0"
   }
 ]

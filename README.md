@@ -44,3 +44,9 @@ The project previews are generated illustrative artwork, labelled on the website
 
 The LinkedIn source screenshot includes account UI and other people. It stays outside public/ and is not deployed.
 
+
+## Latest update: multipage portfolio
+
+Read docs/MULTIPAGE-UPDATE.md first. The site now has Home, Work, six project-detail pages, About, Resume and Contact. GitHub and email are added. The requested terminology is absent from website copy. A one-page resume is available at public/resume/Aniruddha-Mandal-Resume.pdf, with preview/download/print options on /resume. Work includes category filters and search; About includes skill filters and expandable roles. Contact creates a reviewable email draft rather than sending via a backend.
+
+Run node scripts/check-site.mjs after starting the local server to verify all pages, image assets, PDF delivery, links and copy rules. The resume generator is scripts/build-resume.py. Earlier limitations about missing email/GitHub/resume are superseded by this update.

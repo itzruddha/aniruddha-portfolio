@@ -1,10 +1,11 @@
 "use client";
-import { useState } from "react";
+import { useEffect, useState } from "react";
+import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { ArrowUpRight, Code, MagnifyingGlass, ArrowCounterClockwise } from "@phosphor-icons/react";
 import { projects, projectDetails, github } from "@/data/portfolio";
 import { ProjectCard } from "./project-card";
 
-const categories = ["All work", "AI applications", "Web platforms"];
+const categories = ["All work", "AI applications", "Web platforms", "Business websites", "E-commerce"];
 const repositories = [
   {name:"AI image generation", description:"A PHP experiment turning prompts into images with the Nebius API.", url:"https://github.com/itzruddha/ai-image-generate-php", tag:"PHP · AI"},
   {name:"Laravel + React commerce", description:"An e-commerce project built with Laravel, React and Inertia.js.", url:"https://github.com/itzruddha/laravel-react-ecom", tag:"Laravel · React"},
@@ -13,6 +14,7 @@ const repositories = [
 export function WorkExplorer() {
   const [category,setCategory] = useState("All work");
   const [query,setQuery] = useState("");
+  useEffect(() => { const frame = requestAnimationFrame(() => ScrollTrigger.refresh()); return () => cancelAnimationFrame(frame); }, [category, query]);
   const visible = projects.filter(project => (category === "All work" || projectDetails[project.id].category === category) && `${project.name} ${project.description} ${project.features.join(" ")}`.toLowerCase().includes(query.toLowerCase().trim()));
   return <>
     <div className="work-toolbar"><div className="filter-tabs" role="group" aria-label="Filter projects">{categories.map(item => <button type="button" key={item} aria-pressed={category === item} onClick={() => setCategory(item)}>{item}</button>)}</div><label className="project-search"><MagnifyingGlass /><input aria-label="Search projects" type="search" placeholder="Find a project…" value={query} onChange={event => setQuery(event.target.value)} /></label></div>

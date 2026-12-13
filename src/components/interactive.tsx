@@ -1,16 +1,17 @@
 "use client";
-import { useState, useRef, type ReactNode, type FormEvent } from "react";
+import { useState, useRef, useEffect, type ReactNode, type FormEvent } from "react";
 import { Check, Copy, ArrowUpRight, EnvelopeSimple } from "@phosphor-icons/react";
 import { email } from "@/data/portfolio";
 
 export function CopyEmail({ compact = false }: { compact?: boolean }) {
   const [status, setStatus] = useState<"idle" | "copied" | "error">("idle");
   const timer = useRef<ReturnType<typeof setTimeout> | null>(null);
+  useEffect(() => () => { if (timer.current) clearTimeout(timer.current); }, []);
   async function copy() {
     try { await navigator.clipboard.writeText(email); setStatus("copied"); if (timer.current) clearTimeout(timer.current); timer.current = setTimeout(() => setStatus("idle"), 3000); }
     catch { setStatus("error"); }
   }
-  return <span className="copy-email-wrap"><button className={compact ? "copy-email compact" : "copy-email"} type="button" onClick={copy} aria-label="Copy email address">{status === "copied" ? <Check /> : <Copy />}<span>{status === "copied" ? "Email copied" : compact ? "Copy email" : email}</span></button><span className="copy-status" role="status">{status === "error" ? "Copy unavailable. You can select the email address or use the email link." : ""}</span></span>;
+  return <span className="copy-email-wrap"><button className={compact ? "copy-email compact" : "copy-email"} type="button" onClick={copy} aria-label={status === "copied" ? "Email address copied" : "Copy email address"}>{status === "copied" ? <Check /> : <Copy />}<span>{status === "copied" ? "Email copied" : compact ? "Copy email" : email}</span></button><span className="copy-status" role="status">{status === "error" ? "Copy unavailable. You can select the email address or use the email link." : status === "copied" ? "Email address copied to clipboard." : ""}</span></span>;
 }
 
 export function TiltCard({children, className = ""}: {children: ReactNode; className?: string}) {

@@ -43,3 +43,7 @@ The first production build and TypeScript check passed. Final results are record
 4. Check console again, including the icon fix and Three.js fallback.
 5. Test all primary interactions and reduced motion.
 6. Set final result to passed only after the visual gate actually passes.
+
+## Later multipage update
+
+Native browser testing resumed on the next user request. Work routing/filter/search/reset and resume preview worked; desktop Work/Resume and mobile Contact views were inspected. These smoke checks improve coverage but do not replace the missing matched-source screenshot comparison. The full visual-fidelity gate remains blocked; no passed comparison is claimed. See docs/MULTIPAGE-UPDATE.md for the current scope and technical results.
