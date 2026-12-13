@@ -64,9 +64,9 @@ export const projectDetails: Record<string, { headline: string; overview: string
 };
 export const featuredSkills = ["Next.js", "Python", "PostgreSQL", "AI-enabled web applications"];
 export const experience = [
-  { company: "Esyacode Software", role: "Junior PHP Developer", dates: "Oct 2020 — Oct 2021", description: "E-commerce, CRM and POS projects with Laravel and Vue.js.", mode: "Remote", current: false },
-  { company: "Ebox Technologies", role: "Web Developer", dates: "Oct 2021 — Feb 2022", description: "Building for the web, working remotely from Kolkata.", mode: "Remote", current: false },
-  { company: "Fusion TechLab", role: "Web Developer", dates: "Feb 2022 — Dec 2023", description: "Web development across Laravel and Node.js projects.", mode: "Kolkata · On-site", current: false },
-  { company: "Cybergys Technologies", role: "Web Developer", dates: "Mar 2024 — Present", description: "Continuing my journey in software development.", mode: "Kolkata · On-site", current: true },
+  { company: "Esyacode Software", role: "Junior PHP Developer", dates: "Oct 2020 — Oct 2021", description: "I worked on online stores, customer management tools and point-of-sale systems with Laravel and Vue.js.", mode: "Remote", current: false },
+  { company: "Ebox Technologies", role: "Web Developer", dates: "Oct 2021 — Feb 2022", description: "My web development work here included MySQL and REST APIs.", mode: "Kolkata · Remote", current: false },
+  { company: "Fusion TechLab", role: "Web Developer", dates: "Feb 2022 — Dec 2023", description: "I worked on Laravel and Node.js projects. My toolkit here included MySQL and REST APIs.", mode: "Kolkata · On-site", current: false },
+  { company: "Cybergys Technologies", role: "Web Developer", dates: "Mar 2024 — Present", description: "I joined the Kolkata team as a full-time web developer in March 2024.", mode: "Kolkata · On-site", current: true },
 ];
 

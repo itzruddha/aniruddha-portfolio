@@ -8,5 +8,5 @@ out/
 .env.*
 !.env.example
 *.tsbuildinfo
-work/
+/work/
 

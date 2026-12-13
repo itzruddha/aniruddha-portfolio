@@ -5,6 +5,7 @@ import { projects, skills, featuredSkills, experience, email, github, resumeUrl 
 import { ProjectCard } from "@/components/project-card";
 import { CopyEmail } from "@/components/interactive";
 import { ExpertiseOrbit } from "@/components/orbit";
+import "./career.css";
 
 export default function Home() {
   return <>
@@ -47,20 +48,28 @@ export default function Home() {
         <div className="about-note" data-reveal><Asterisk weight="bold" aria-hidden="true" /><p>I work across the stack to turn complex requirements into useful applications. My foundation is in web development; my next chapter brings that experience into AI.</p></div>
       </section>
 
-      <section id="journey" className="journey-section" aria-labelledby="journey-title">
-        <div className="page-shell">
-          <p className="eyebrow" data-reveal>03 / My journey</p>
-          <div className="journey-heading" data-reveal><h2 id="journey-title">Six years.<br />Always building.</h2><p>Different teams. New challenges.<br />One continuing curiosity.</p></div>
-          <div className="career-grid">
-            <div className="career-rail" aria-hidden="true"><div className="career-progress" /></div>
-            {experience.map((job,index) => <article className={`career-stop ${job.current ? "current" : ""}`} key={job.company}>
-              <div className="career-node" aria-hidden="true" />
-              <p className="career-date"><span>0{index+1} /</span> {job.dates}</p>
-              {job.current && <span className="current-badge">Current</span>}
-              <h3>{job.company}</h3><p className="career-role">{job.role}</p><p className="career-description">{job.description}</p><p className="career-mode">{job.mode}</p>
-            </article>)}
+      <section id="journey" className="career-section" aria-labelledby="journey-title">
+        <div className="page-shell career-layout">
+          <div className="career-intro">
+            <p className="career-label">Work experience</p>
+            <h2 id="journey-title">Six years in<br />web development</h2>
+            <p className="career-summary">I started with Laravel and Vue.js on retail and business software. Today my focus is Next.js, Python and AI applications.</p>
+            <div className="career-links">
+              <a className="text-link" href={resumeUrl} download>Download résumé <DownloadSimple aria-hidden="true" /></a>
+              <Link className="text-link" href="/work">Explore projects <ArrowUpRight aria-hidden="true" /></Link>
+            </div>
           </div>
-          <div className="education"><GraduationCap weight="bold" aria-hidden="true" /><span>BCA, Computer Science</span><i>/</i><span>Brainware University</span><i>/</i><span>2017–2020</span></div>
+          <ol className="role-history" aria-label="Roles, most recent first">
+            {[...experience].reverse().map(job => (
+              <li key={job.company} className={job.current ? "present-role" : undefined}>
+                <p className="role-dates">{job.dates}</p>
+                <h3>{job.company}</h3>
+                <p className="role-title">{job.role} <span>· {job.mode}</span></p>
+                {!job.current && <p className="role-scope">{job.description}</p>}
+              </li>
+            ))}
+          </ol>
+          <p className="career-degree"><GraduationCap aria-hidden="true" /><span>BCA in Computer Science</span><span>Brainware University · 2017–2020</span></p>
         </div>
       </section>
 
