@@ -1,0 +1,12 @@
+# Private reference screenshot and raw profile data are local handoff material.
+source/linkedin-profile-screenshot.png
+# Standard future app exclusions
+node_modules/
+.next/
+out/
+.env
+.env.*
+!.env.example
+*.tsbuildinfo
+work/
+

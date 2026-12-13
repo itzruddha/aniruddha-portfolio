@@ -1,0 +1,12 @@
+Continue my Next.js personal portfolio from this folder. Read README.md, docs/IMPLEMENTATION.md, docs/BUILD-STATUS.md and design-qa.md first. Then inspect src/data/portfolio.ts, src/app/page.tsx, src/app/globals.css and designs/current.
+
+The website is implemented, with the latest graphite/lime visual direction, massive sans-serif headings, my monochrome striped-shirt/glasses portrait, selected projects, skills, career timeline, GSAP and a small Three.js enhancement. Public artwork is in public/images; the original photo is preserved under assets/portraits. Earlier rejected designs are archived.
+
+I am Aniruddha Mandal, a software developer with six years of experience. Audience: both hiring managers and freelance clients. Stack: Next.js/React/TypeScript/Tailwind; backend later. Emphasize Next.js, Python, PostgreSQL and AI application development while showing the wider verified stack.
+
+The project links are Relaydesk at https://multi-chatbot.vercel.app/ and GlamSheet at https://dev.glamsheet.com/. Dummy AI Document Assistant is clearly Concept. Contact points to my real LinkedIn. No public email/GitHub/resume was supplied.
+
+Build/lint/typecheck results are in docs/BUILD-STATUS.md. Visual QA is BLOCKED, not passed: the in-app browser was unavailable; native Chrome rendered desktop/mobile views, but I stopped Computer Use with Escape before the full QA sequence finished. Resume browser testing only on a new authorized turn. Capture matched desktop/mobile screenshots, compare together to the references, and finish interaction/reduced-motion/console checks before claiming visual completion.
+
+Read the code before changing it; do not restart a builder interview or re-scaffold. The historical docs/HANDOFF.md and docs/CONVERSATION-SUMMARY.md explain earlier decisions but no longer reflect implementation status.
+

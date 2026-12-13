@@ -1,0 +1,169 @@
+{
+  "name": "Aniruddha Mandal",
+  "location": "Kolkata, West Bengal, India",
+  "headline": "Full-stack Developer & AI Application Developer",
+  "yearsOfExperience": 6,
+  "experienceNote": "User explicitly says 6 years; older LinkedIn About text says 5. Use the user's updated figure.",
+  "linkedin": "https://www.linkedin.com/in/aniruddhamandal01/",
+  "audiences": [
+    "Hiring managers",
+    "Freelance clients"
+  ],
+  "websiteStack": {
+    "frontend": "Next.js",
+    "backend": "Later; implementation not decided"
+  },
+  "skillSources": {
+    "userStated": [
+      "Next.js",
+      "Python",
+      "PostgreSQL",
+      "AI application development"
+    ],
+    "visibleInLinkedInScreenshot": [
+      "Laravel",
+      "PHP",
+      "JavaScript",
+      "Vue.js",
+      "Node.js",
+      "MySQL",
+      "MongoDB",
+      "AWS EC2",
+      "Ubuntu",
+      "CentOS",
+      "REST APIs",
+      "Cloud Applications",
+      "phpMyAdmin",
+      "PHP Frameworks"
+    ],
+    "note": "Spelling normalized from VueJS, NodeJs, MongDB, Pgsql, PhpMyAdmin. Screenshot shows Skills (18), but only Cloud Applications and PhpMyAdmin are expanded there. Other visible skills come from headline, roles, and education. Complete LinkedIn Skills list remains unverified."
+  },
+  "experience": [
+    {
+      "company": "Esyacode Software",
+      "title": "Junior PHP Developer",
+      "start": "2020-10",
+      "end": "2021-10",
+      "employmentType": "Full-time",
+      "workMode": "Remote",
+      "description": "Worked on e-commerce, CRM and POS projects with Laravel and Vue.js.",
+      "source": "LinkedIn screenshot"
+    },
+    {
+      "company": "Ebox Technologies",
+      "title": "Web Developer",
+      "start": "2021-10",
+      "end": "2022-02",
+      "employmentType": "Full-time",
+      "workMode": "Remote",
+      "location": "Kolkata, West Bengal, India",
+      "description": "Web development.",
+      "source": "LinkedIn screenshot"
+    },
+    {
+      "company": "Fusion TechLab",
+      "title": "Web Developer",
+      "start": "2022-02",
+      "end": "2023-12",
+      "employmentType": "Full-time",
+      "workMode": "On-site",
+      "location": "Kolkata, West Bengal, India",
+      "description": "Worked on Laravel and Node.js projects.",
+      "source": "LinkedIn screenshot"
+    },
+    {
+      "company": "Cybergys Technologies",
+      "title": "Web Developer",
+      "start": "2024-03",
+      "end": null,
+      "current": true,
+      "employmentType": "Full-time",
+      "workMode": "On-site",
+      "location": "Kolkata, West Bengal, India",
+      "description": null,
+      "source": "LinkedIn screenshot"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Brainware University",
+      "degree": "BCA",
+      "subject": "Computer Science",
+      "start": "2017-06",
+      "end": "2020-07",
+      "grade": "A+",
+      "source": "LinkedIn screenshot"
+    }
+  ],
+  "certificationsVisible": [
+    {
+      "title": "Complete Modern JavaScript Firebase BootCamp the beginner",
+      "issuer": "Udemy",
+      "issued": "2021-06"
+    },
+    {
+      "title": "Full Stack Website Development",
+      "issuer": "Udemy",
+      "issued": "2020-08"
+    }
+  ],
+  "certificationsNote": "Screenshot says three licenses/certifications; only two entries are visible. Do not invent the third.",
+  "projects": [
+    {
+      "name": "Relaydesk",
+      "url": "https://multi-chatbot.vercel.app/",
+      "status": "User-supplied current project",
+      "description": "AI and human customer support.",
+      "observedPublicPageFeatures": [
+        "Answers from help content",
+        "Knowledge base",
+        "Team inbox",
+        "Website widget",
+        "Human handoff"
+      ],
+      "verification": "Public landing page reviewed; authenticated product and backend functionality were not tested.",
+      "personalContribution": null,
+      "stack": null,
+      "metrics": null
+    },
+    {
+      "name": "GlamSheet",
+      "url": "https://dev.glamsheet.com/",
+      "status": "User-supplied current project",
+      "description": "Platform for salons, spas and beauty businesses.",
+      "observedPublicPageFeatures": [
+        "Business sign-in",
+        "Account registration link",
+        "Booking-related messaging"
+      ],
+      "verification": "Login page reviewed. Dashboard preview link did not navigate successfully; internal features unverified.",
+      "personalContribution": null,
+      "stack": null,
+      "metrics": null
+    },
+    {
+      "name": "AI Document Assistant",
+      "status": "Proposed concept only; not built",
+      "description": "Proposed document Q&A and summarization demonstration.",
+      "mustLabelAsConcept": true
+    }
+  ],
+  "unknowns": [
+    "Expanded LinkedIn Skills list",
+    "Full About section",
+    "Third certification",
+    "Detailed contributions and stack for each project",
+    "GitHub URL",
+    "Email address for publication",
+    "Resume file",
+    "High-resolution portrait"
+  ],
+  "photoNote": "Design mockup portrait is AI-generated from the supplied screenshot reference; use a user-approved original portrait for the finished site.",
+  "provenance": {
+    "captured": "2026-12-14",
+    "timezone": "Asia/Calcutta",
+    "profileSource": "source/linkedin-profile-screenshot.png",
+    "directLinkedInRead": "Blocked by sign-in wall; all profile facts are transcribed from user screenshot or chat."
+  }
+}
+
